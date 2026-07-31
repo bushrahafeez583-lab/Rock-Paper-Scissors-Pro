@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors Pro</title>
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Rock-Paper-Scissors-Game</h1>
+
+    <div class="players">
+
+        <div class="player-card">
+
+            <div class="avatar">
+                <i class="fas fa-robot"></i>
+            </div>
+
+            <h2>Computer</h2>
+
+            <div class="choice-buttons">
+
+                <button id="cRock" disabled>
+                    ✊ Rock
+                </button>
+
+                <button id="cPaper" disabled>
+                    ✋ Paper
+                </button>
+
+                <button id="cScissors" disabled>
+                    ✌️ Scissors
+                </button>
+
+            </div>
+
+        </div>
+        <div class="center">
+
+            <div id="timer" class="timer">
+                Start
+            </div>
+
+            <div id="winnerIcon" class="winner-icon">
+                ❔
+            </div>
+
+            <h2 id="result">
+                Choose your move
+            </h2>
+
+        </div>
+
+
+        <div class="player-card">
+
+            <div class="avatar">
+                <i class="fas fa-user"></i>
+            </div>
+
+            <h2>You</h2>
+
+            <div class="choice-buttons">
+
+                <button class="choice" data-choice="rock">
+                    ✊ Rock
+                </button>
+
+                <button class="choice" data-choice="paper">
+                    ✋ Paper
+                </button>
+
+                <button class="choice" data-choice="scissors">
+                    ✌️ Scissors
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="selected-box">
+
+        <div>
+
+            <h3>Your Choice</h3>
+
+            <div id="userChoice">
+                -
+            </div>
+
+        </div>
+
+        <div>
+
+            <h3>Computer Choice</h3>
+
+            <div id="computerChoice">
+                -
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="score-board">
+
+        <div class="score">
+
+            <h2>Player</h2>
+
+            <span id="playerScore">
+                0
+            </span>
+
+        </div>
+
+        <div class="score">
+
+            <h2>Draw</h2>
+
+            <span id="drawScore">
+                0
+            </span>
+
+        </div>
+
+        <div class="score">
+
+            <h2>Computer</h2>
+
+            <span id="computerScore">
+                0
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <div class="bottom-buttons">
+
+        <button id="resetBtn">
+            🔄 Reset Game
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
